@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>ExpressEats</title>
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <table>
+    <tr>
+      <th>Pizza</th>
+      <th>Pasta</th>
+      <th>Drinks</th>
+    </tr>
+    <tr>
+      <!-- Pizza Column -->
+      <td>
+        <label>Flavor:</label>
+        <select id="pizzaFlavor" onchange="calculateTotal()">
+          <option value="0">--Select Flavor--</option>
+          <option value="0">Ham and Cheese</option>
+          <option value="0">Cheese</option>
+          <option value="0">Hawaiian</option>
+          <option value="0">Pepperoni</option>
+        </select>
+        <br>
+        <label>Size:</label>
+        <select id="pizzaSize" onchange="calculateTotal()">
+          <option value="0">--Select--</option>
+          <option value="300">Small</option>
+          <option value="500">Medium</option>
+          <option value="700">Large</option>
+          <option value="1000">Extra Large</option>
+        </select>
+        <br>
+        <label>Quantity:</label>
+        <input type="number" id="pizzaQuantity" min="0" value="0" onchange="calculateTotal()">
+      </td>
+
+      <!-- Pasta Column -->
+      <td>
+        <label></label>
+        <select id="pastaFlavor" onchange="calculateTotal()">
+          <option value="0">--Select--</option>
+          <option value="120">Carbonara</option>
+          <option value="120">Spaghetti</option>
+          <option value="150">Alfredo</option>
+          <option value="150">Bolognese</option>
+        </select>
+        <br>
+        <label>Quantity:</label>
+        <input type="number" id="pastaQuantity" min="0" value="0" onchange="calculateTotal()">
+      </td>
+
+      <!-- Drinks Column -->
+      <td>
+        <label></label>
+        <select id="drinkFlavor" onchange="calculateTotal()">
+          <option value="0">--Select--</option>
+          <option value="20">Coke</option>
+          <option value="20">Sprite</option>
+          <option value="20">Royal</option>
+          <option value="20">Mountain Dew</option>
+        </select>
+        <br>
+        <label>Quantity:</label>
+        <input type="number" id="drinkQuantity" min="0" value="0" onchange="calculateTotal()">
+      </td>
+    </tr>
+
+    <!-- Total -->
+    <tr>
+      <td colspan="3">
+        <h3 id="total">Total: ₱0.00</h3>
+      </td>
+    </tr>
+
+    <!-- Tendered -->
+    <tr>
+      <td colspan="1">Amount:</td>
+      <td colspan="2"><input type="number" id="tendered" placeholder="Enter amount" oninput="calculateChange()"></td>
+    </tr>
+
+    <!-- Change -->
+    <tr>
+      <td colspan="3">
+        <h3 id="change">Change: ₱0.00</h3>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>
